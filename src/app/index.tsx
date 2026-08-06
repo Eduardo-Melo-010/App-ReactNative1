@@ -1,6 +1,7 @@
 import { StyleSheet, ScrollView, View, Image, Text } from "react-native"   
 
 import { Input } from "@/components/input"
+import { Button } from "@/components/button"
 
 export default function Index() {
     return(
@@ -17,8 +18,13 @@ export default function Index() {
 
                 <View style = {styles.form}>
                     <Input placeholder = "E-mail" keyboardType="email-address"/>
-                    <Input placeholder = "Senha" secureTextEntry/>
+                    <Input placeholder = "Senha" secureTextEntry />
+                    <Button label = "Entrar"/>
                 </View>
+
+                <Text style = {styles.footerText}>
+                    Não tem uma conta? Cadastre-se
+                </Text>
             </View>
         </ScrollView>
     )
@@ -47,5 +53,10 @@ const styles = StyleSheet.create({
         marginTop: 24,
         gap: 12,
     },
+    footerText: {
+        textAlign: "center",
+        marginTop: 24,
+        color:"#585860",
+    }
 })
       
